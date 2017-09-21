@@ -1,11 +1,11 @@
 ### what influence inference performance? 
 inference time on GPU depends on several factors
-* GPU
-* Batch size
-* CUDNN
-* CUDA
+* GPU (GTX TITAN X in paper)
+* Batch size (less than 32 is inefficient)
+* CUDNN (5 in paper)
+* CUDA (8 in paper)
 * Caffe
-* OS
+* OS (ubuntu 16 in paper)
 
 The results may varies a bit in each run.
 
