@@ -2,7 +2,7 @@
 
 ### how do we come up with 40%, 80%, 60%?
 Given `2 : 4 : 3` preserving ratio for branch2a,branch2b,branch2c, we define them as `2x,4x,3x` respectively.  
-the original complexity for a block ratio is `1/2:9/16:1/2`  
-Then `30%*(1/2+9/16+1/2) = 1/2*2x*4x+ 9/16*4x*3x + 1/2*3x`  
+the original complexity for a block ratio is `1/4:9/16:1/4`  
+Then `30%*(1/4+9/16+1/4) = 1/4*2x*4x+ 9/16*4x*3x + 1/4*3x`  
 Solve this, we got `x=20%`  
 Then we got preserving ratio `40%, 80%, 60%` for branch2a,branch2b,branch2c 
